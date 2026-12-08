@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-18",
+ "generated": "2026-12-08",
  "stats": {
-  "total": 251,
+  "total": 252,
   "a_conf": 81,
   "q1": 43,
   "first_year": 1992,
@@ -343,6 +343,28 @@
    "topics": [
     "recsys",
     "social"
+   ],
+   "selected": false,
+   "award": ""
+  },
+  {
+   "key": "openalex:W7247749631",
+   "title": "When Less is More: Improving Neural IR Performance by Reducing Representation",
+   "authors": [
+    "Andrea Pasin",
+    "Guglielmo Faggioli",
+    "Nicola Ferro",
+    "Raffaele Perego",
+    "Nicola Tonellotto"
+   ],
+   "year": 2026,
+   "type": "journal",
+   "venue": "",
+   "venue_full": "Information Retrieval Research",
+   "url": "https://doi.org/10.54195/irrj.27708",
+   "arxiv": "",
+   "topics": [
+    "neural-ir"
    ],
    "selected": false,
    "award": ""
