@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-17",
  "stats": {
-  "total": 252,
+  "total": 253,
   "a_conf": 81,
   "q1": 43,
   "first_year": 1992,
@@ -343,6 +343,29 @@
    "topics": [
     "recsys",
     "social"
+   ],
+   "selected": false,
+   "award": ""
+  },
+  {
+   "key": "openalex:W7252663675",
+   "title": "Unified Multi-Granularity Index for Long-Document Dense Retrieval",
+   "authors": [
+    "Francesca Pezzuti",
+    "MATTIA SEGRETO",
+    "Raffaele Perego",
+    "Sean MacAvaney",
+    "Nicola Tonellotto"
+   ],
+   "year": 2026,
+   "type": "conf",
+   "venue": "",
+   "venue_full": "Enlighten: Publications (University of Glasgow)",
+   "url": "https://openalex.org/W7252663675",
+   "arxiv": "",
+   "topics": [
+    "efficient-ir",
+    "neural-ir"
    ],
    "selected": false,
    "award": ""
