@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-20",
  "stats": {
   "total": 253,
   "a_conf": 81,
@@ -352,7 +352,7 @@
    "title": "Unified Multi-Granularity Index for Long-Document Dense Retrieval",
    "authors": [
     "Francesca Pezzuti",
-    "MATTIA SEGRETO",
+    "Mattia Segreto",
     "Raffaele Perego",
     "Sean MacAvaney",
     "Nicola Tonellotto"
